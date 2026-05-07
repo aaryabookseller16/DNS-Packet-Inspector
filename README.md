@@ -2,6 +2,10 @@
 
 A small C++17 command-line DNS client that builds raw UDP DNS queries, sends them to a selected resolver, and decodes the response packet.
 
+## Academic Integrity Notice
+
+This project originated from my CSCE 612 coursework. It is shared for portfolio and reference purposes only. Copying code, submitting derived work, or using this repository to complete coursework may violate the Aggie Honor Code or another institution's academic integrity policy. Responsibility for any misuse belongs to the person who copies, references, or submits the work improperly, not to me.
+
 ## Highlights
 
 - Hand-built DNS header and question encoding.
